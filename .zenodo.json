@@ -1,0 +1,28 @@
+{
+  "title": "IEEE-754 Binary32 (FP32) Normalization and Inverse Math Zero-NOT Boolean Circuits (rsqrt, rcp, erf, atan \u2014 Exhaustively Proven <= 1 ULP on All 2^32 Inputs)",
+  "upload_type": "software",
+  "description": "Eight verified zero-NOT {AND, XOR, XNOR} Boolean circuits for IEEE-754 binary32 (FP32) normalization and inverse math functions: fp32_rsqrt (min_and: 1,490 AND / AD=87, min_ad: 1,785 AND / AD=44), fp32_rcp (min_and: 1,626 AND / AD=103, min_ad: 1,971 AND / AD=59), fp32_erf (min_and: 4,533 AND / AD=139, min_ad: 5,270 AND / AD=82), and fp32_atan (min_and: 4,266 AND / AD=177, min_ad: 5,019 AND / AD=101). Every circuit is exhaustively proven <= 1 ULP across all 2^32 = 4,294,967,296 float32 inputs (34,359,738,368 total evaluations) via the bundled C/OpenMP verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP32",
+    "rsqrt",
+    "reciprocal",
+    "erf",
+    "atan",
+    "RMSNorm",
+    "LayerNorm",
+    "Softmax",
+    "privacy-preserving machine learning",
+    "Boolean circuits",
+    "secure multi-party computation",
+    "AND-depth",
+    "exhaustive verification"
+  ]
+}
